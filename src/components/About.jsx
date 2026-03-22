@@ -231,7 +231,7 @@ const About = () => {
                   </>
                 ) : (
                   <span className="about__card-caption-label" style={{ color: 'var(--clr-text-muted)' }}>
-                    Me competiting at Deca Provincials!
+                    Me competing at Deca Provincials!
                   </span>
                 )}
               </div>
