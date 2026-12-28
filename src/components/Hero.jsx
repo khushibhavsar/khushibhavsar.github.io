@@ -88,7 +88,7 @@ const Hero = () => {
 
           {/* Tagline */}
           <p className="hero__tagline">
-            I'm a Grade 12 student passionate about{' '}
+            I'm a Computer Engineering student at Queen's University passionate about{' '}
             <strong>software engineering</strong>,{' '}
             <strong>computer science</strong>, and{' '}
             <strong>entrepreneurship</strong>. I enjoy collaborating
