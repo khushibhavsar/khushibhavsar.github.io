@@ -105,7 +105,7 @@ const About = () => {
 
             <div className="about__body">
               <p>
-                Hi! I'm <strong>Khushi Bhavsar</strong>, a Grade 12 student passionate about using technology to solve real-world problems and bring creative ideas to life. I'm especially interested in the intersection of <strong>software, design, and entrepreneurship</strong>.
+                Hi! I'm <strong>Khushi Bhavsar</strong>, a 1st Year Computer Engineering student @ Queen's University, passionate about using technology to solve real-world problems and bring creative ideas to life. I'm especially interested in the intersection of <strong>software, design, and entrepreneurship</strong>.
               </p>
               <p>
                 I enjoy building <strong>web applications</strong> that are both functional and engaging; from interactive games using p5.js to full platforms designed to empower creators. For me, every project is an opportunity to experiment, learn, and improve as a developer.
