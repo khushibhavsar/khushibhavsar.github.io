@@ -10,32 +10,46 @@ import '../styles/sections.css';
 // ── Experience data ───────────────────────────────────────────
 const EXPERIENCE = [
   {
-    period: '2024 – Present',
+    period: '2026 – Present',
+    role: 'Research Member',
+    org: "Queen's Aero Design Team",
+    description:
+      'Contribute to research on aircraft design and engineering concepts, supporting the team’s exploration of technical solutions for aerospace design projects.',
+  },
+  {
+    period: '2026 – Present',
+    role: 'Mechanical Team Member',
+    org: "Queen's Vex U Robotics Design Team",
+    description:
+      'Design and build competition robots using Onshape, collaborating on mechanical design, assembly, fabrication, testing, and troubleshooting to improve performance and reliability.',
+  },
+  {
+    period: 'Jul. 2026 – Aug. 2026',
+    role: 'Program Instructor',
+    org: 'Nutty Scientists Canada',
+    description:
+      'Delivered hands-on STEM instruction to 20+ students across chemistry, physics, biology, and forensic science. Led 15+ live scientific demonstrations and experiments, guiding students through interactive problem-solving activities.',
+  },
+  {
+    period: 'Jul. 2024 – Aug. 2026',
     role: 'Web Developer',
     org: 'Superposition Toronto',
     description:
-      'Monitored website performance and resolved 15+ technical or content issues, ensuring consistent functionality, accessibility, and up-to-date information for the organization’s community and events.',
+      'Developed website sections using HTML and CSS to showcase 10+ STEM initiatives and direct visitors to the organization’s case competition. Engineered interactive statistics components to visualize organizational impact and enhance user experience.',
   },
   {
-    period: '2022 - 2026',
+    period: 'Aug. 2022 – Aug. 2025',
     role: 'Lead Programmer',
     org: 'Tech Under Twenty',
     description:
-      'Developed and maintained the Tech Under Twenty website by implementing 10+ responsive design and functionality improvements, ensuring a user-friendly experience and reliable performance for 500+ youth visitors exploring technology opportunities.',
+      'Delivered an attendance tracking application designed to streamline event check-in and attendance management for 150+ participants. Maintained website components and 5+ event sections through UI debugging and HTML/CSS updates.',
   },
   {
-    period: '2023 – 2024',
-    role: 'Promotion Associate',
-    org: 'Marketyze',
-    description:
-      'Engaged with 100+ community members by responding to user inquiries and crafting 25+ Instagram captions for Marketyze’s social media, helping promote internships, competitions, and workshops to 1,000+ youth worldwide and contributing to increased audience engagement.',
-  },
-  {
-    period: '2022 – 2023',
+    period: 'Oct. 2022 – Sept. 2023',
     role: 'Graphic Designer Intern',
     org: 'Girl Genius',
     description:
-      'Produced 10+ editorial illustrations per issue for the Girl Genius STEAM magazine, transforming article themes into visually engaging graphics that enhanced readability and supported the organization’s mission of empowering young female leaders in science and technology.',
+      'Produced 10+ editorial illustrations per issue for a STEAM magazine, transforming complex article themes into visually engaging content that enhanced readability and supported the organization’s mission of empowering young female leaders in science and technology.',
   },
 ];
 
