@@ -223,18 +223,12 @@ const About = () => {
               </div>
 
               {/* Caption bar */}
-              <div className="about__card-caption">
-                {active ? (
-                  <>
-                    <span className="about__card-caption-emoji">{active.emoji}</span>
-                    <span className="about__card-caption-label">{active.label}</span>
-                  </>
-                ) : (
-                  <span className="about__card-caption-label" style={{ color: 'var(--clr-text-muted)' }}>
-                    Me competiting at Deca Provincials!
-                  </span>
-                )}
-              </div>
+              {active && (
+                <div className="about__card-caption">
+                  <span className="about__card-caption-emoji">{active.emoji}</span>
+                  <span className="about__card-caption-label">{active.label}</span>
+                </div>
+              )}
             </div>
           </div>
 
