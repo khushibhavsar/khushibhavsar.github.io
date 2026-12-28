@@ -22,16 +22,26 @@ const PROJECTS = [
     linkLabel: 'View Project',
   },
   {
-    id: 'bloom',
-    title: 'Bloom Quest',
-    subtitle: 'Adventure Game · p5.js',
-    icon: '🌱',
+    id: 'northstar',
+    title: 'NorthStar',
+    subtitle: 'Personalized Travel Planner',
+    icon: '🧭',
     bandClass: 'project-card__band--bloom',
     description:
-      'A fast-paced adventure game where a seed navigates a vivid world — collecting water droplets to grow while dodging obstacles. Built entirely with p5.js for smooth, canvas-based gameplay.',
-    tags: ['p5.js', 'JavaScript', 'Game Dev', 'Canvas'],
-    link: 'https://github.com/khushibhavsar/bloom-quest',
-    linkLabel: 'Play Game',
+      'A personalized trip-planning application that generates day-by-day itineraries using attraction data, custom filtering and scheduling logic based on user travel preferences.',
+    tags: ['React', 'JavaScript', 'Vite', 'Geoapify API', 'Wikipedia API'],
+    link: 'https://khushibhavsar.github.io/northstar/',
+    linkLabel: 'View Project',
+  },
+  {
+    id: 'water-filtration',
+    title: 'Water Filtration System',
+    subtitle: "Engineering Design · Queen's University",
+    icon: '💧',
+    bandClass: 'project-card__band--water',
+    description:
+      'A semi-automated water filtration prototype that achieved an 83% reduction in water turbidity. Integrated Arduino-controlled fluid transfer, C++ programming, and custom CAD-designed mounting components to support the filtration process.',
+    tags: ['C++', 'Arduino', 'Fusion 360', 'CAD', 'Prototyping'],
   },
 ];
 
@@ -87,9 +97,16 @@ const ProjectCard = ({ project, delay }) => {
         </div>
 
         {/* Link */}
-        <a href={project.link} className="project-card__link" aria-label={`${project.linkLabel} – ${project.title}`}>
-          {project.linkLabel} <span aria-hidden="true">↗</span>
-        </a>
+       {/* Link */}
+{project.link && (
+  <a
+    href={project.link}
+    className="project-card__link"
+    aria-label={`${project.linkLabel} – ${project.title}`}
+  >
+    {project.linkLabel} <span aria-hidden="true">↗</span>
+  </a>
+)}
       </div>
     </article>
   );
