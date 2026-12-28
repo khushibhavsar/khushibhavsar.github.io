@@ -146,6 +146,9 @@
 
 .project-card__band--inspira { background: linear-gradient(90deg, var(--clr-sage), var(--clr-sage-mid)); }
 .project-card__band--bloom   { background: linear-gradient(90deg, var(--clr-forest), var(--clr-sage)); }
+.project-card__band--water {
+  background: linear-gradient(90deg, #619baf, #91bcb4);
+}
 
 .project-card__body {
   padding: var(--space-lg);
