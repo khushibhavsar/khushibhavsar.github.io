@@ -11,23 +11,31 @@ import '../styles/sections.css';
 const SKILL_GROUPS = [
   {
     icon: '🌐',
-    name: 'Coding Languages',
-    items: ['Java', 'JavaScript', 'Python', 'HTML/CSS'],
+    name: 'Programming Languages',
+    items: ['Java', 'JavaScript', 'Python', 'HTML/CSS', 'C/C++'],
   },
   {
-    icon: '🎮',
+    icon: '⚙️',
     name: 'Frameworks & Libraries',
-    items: ['p5.js', 'React', 'Bootstrap'],
+    items: ['React', 'Node.js'],
   },
   {
     icon: '🛠️',
     name: 'Developer Tools',
-    items: ['Git', 'GitHub', 'VS Code', 'Arduino IDE', 'Replit'],
+    items: ['Git', 'GitHub', 'VS Code', 'Replit', 'Arduino IDE'],
   },
   {
-    icon: '💡',
+    icon: '🎨',
     name: 'Design & Content Tools',
-    items: ['Figma', 'UI/UX Design', 'Wordpress', 'Problem Canva', 'Adobe Photoshop', 'MS '],
+    items: [
+      'Figma',
+      'Fusion 360',
+      'Onshape',
+      'Canva',
+      'Adobe Photoshop',
+      'Microsoft Office',
+      'WordPress'
+    ],
   },
 ];
 
