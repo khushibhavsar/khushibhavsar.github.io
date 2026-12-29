@@ -59,7 +59,7 @@ const INTERESTS = [
   {
     label: 'Game Dev',
     emoji: '🎮',
-    image: process.env.PUBLIC_URL + '/assets/bloomquest.png',
+    image: process.env.PUBLIC_URL + '/assets/byob.png',
     alt:   'Game Development',
   },
   {
