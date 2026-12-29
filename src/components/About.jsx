@@ -215,8 +215,8 @@ const About = () => {
                     src={process.env.PUBLIC_URL + '/assets/me.jpeg'}
                     alt="Placeholder leaf"
                     className="about__card-img"
-                  />
-        
+                   />
+                </div>
               </div>
 
               {/* Caption bar */}
