@@ -34,6 +34,25 @@ const PROJECTS = [
     linkLabel: 'View Project',
   },
   {
+  id: 'byob',
+  title: 'Build Your Own Bear (BYOB)',
+  subtitle: 'Interactive Character Customization',
+  icon: '🧸',
+  bandClass: 'project-card__band--bloom',
+  description:
+    'An interactive woodland-inspired teddy bear creator featuring real-time character customization, layered illustrations, animated interactions and personalized birth certificates. Designed as a foundation for a future cozy gaming experience.',
+  tags: [
+    'React',
+    'TypeScript',
+    'Vite',
+    'CSS',
+    'SVG',
+    'Local Storage'
+  ],
+  link: 'https://khushibhavsar.github.io/byob/',
+  linkLabel: 'View Project',
+},
+  {
     id: 'water-filtration',
     title: 'Water Filtration System',
     subtitle: "Engineering Design · Queen's University",
