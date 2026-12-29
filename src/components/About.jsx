@@ -343,7 +343,7 @@ const About = () => {
           background: transparent;
           box-shadow: none;
           border-radius: 0;
-          max-width: 440px;
+          max-width: 550px;
           overflow: visible;
         }
         
