@@ -1,0 +1,89 @@
+/* scrapbook.css: hand-drawn layer. Remove its import in App.jsx to undo everything. */
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&display=swap');
+
+:root {
+  --sb-ink: #6f925c;
+  --sb-tape: rgba(200, 216, 180, .75);
+  --sb-hand: 'Caveat', cursive;
+  --sb-wobble: 22px 14px 26px 12px / 13px 24px 12px 22px;
+
+  /* motifs taken from the photo frame: star-flower, leaves, wavy line */
+  --sb-flower: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23f2bd4f' d='M12 2l3 6.500 7 1-5 4.500 1.500 8-6.500-4-6 4 1-8-5-5 7.500-.500z'/%3E%3C/svg%3E");
+  --sb-underline: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 24' fill='none' stroke='%236f925c' stroke-width='1.800' stroke-linecap='round'%3E%3Cpath d='M3 15q17-8 33-1t34-1 35 0 30-2'/%3E%3Cpath d='M141 13q8-14 18-9-4 12-18 9q12 0 24 8-13 6-24-8'/%3E%3C/svg%3E");
+  --sb-envelope: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 90' fill='none' stroke='%23c8d8b4' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 24q48-4 96-1 3 28 0 54-49 4-95 1-3-27-1-54zM14 26q24 22 45 32 24-12 47-33M14 76l33-28M106 75L73 49'/%3E%3Cpath stroke='%23f2bd4f' d='M98 3l2 6 7 1-6 3 2 7-5-5-6 3 3-6-4-5 6 1z'/%3E%3C/svg%3E");
+  --sb-code: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 36' fill='none' stroke='%236f925c' stroke-width='1.500' stroke-linecap='round'%3E%3Cpath d='M13 9Q8 14 3 18q5 5 11 9M34 8q6 6 11 10-6 4-10 9M28 5l-8 26'/%3E%3C/svg%3E");
+}
+
+/* Every section heading: wavy underline ending in a sprig */
+.section-title::after {
+  content: ''; display: block; width: 170px; height: 24px; margin-top: .4rem;
+  background: var(--sb-underline) no-repeat left / contain;
+}
+.section-label::after {
+  content: ''; width: 14px; height: 14px; transform: rotate(12deg);
+  background: var(--sb-flower) no-repeat center / contain;
+}
+
+/* Pencil squiggle under key words */
+.hero__tagline strong, .about__body strong {
+  background: linear-gradient(transparent 68%, rgba(242,189,79,.3) 68% 92%, transparent 92%);
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+
+/* Handwritten notes (edit the words here). They sit in normal flow, never over content */
+.hero__cta-row::after, .about__visual::after {
+  font: 600 1.35rem/1.2 var(--sb-hand); color: var(--sb-ink); pointer-events: none;
+}
+.hero__cta-row::after { content: '\2934  come see what I\2019ve made'; flex-basis: 100%; transform: rotate(-2deg); }
+.about__visual::after { content: '\2191  little pieces of me'; display: block; max-width: 440px; width: 100%; text-align: right; transform: rotate(-2deg); }
+
+/* Projects: sketch border, washi tape, numbered label, code doodle */
+.projects__grid { counter-reset: sb-project; }
+.project-card { border: 1.5px solid var(--sb-ink); border-radius: var(--sb-wobble); counter-increment: sb-project; }
+.project-card::after {
+  content: ''; position: absolute; top: -3px; left: 50%; width: 84px; height: 22px;
+  background: var(--sb-tape); transform: translateX(-50%) rotate(-3deg); pointer-events: none;
+}
+.project-card__body::before {
+  content: 'project no. ' counter(sb-project);
+  display: table; margin-bottom: .7rem; padding: 0 .6rem;
+  font: 600 1.1rem var(--sb-hand); color: var(--clr-forest-deep);
+  background: var(--clr-parchment); border: 1px dashed var(--sb-ink); transform: rotate(-2deg);
+}
+.project-card__body { position: relative; }
+.project-card__body::after {
+  content: ''; position: absolute; top: 4.2rem; right: 1.4rem; width: 48px; height: 36px;
+  background: var(--sb-code) no-repeat center / contain; opacity: .7; pointer-events: none;
+}
+
+/* Skills: organic cards, flower sticker, checkmarks */
+.skills__group { position: relative; border: 1.5px solid var(--sb-ink); border-radius: var(--sb-wobble); }
+.skills__group::after {
+  content: ''; position: absolute; top: 14px; right: 16px; width: 22px; height: 22px;
+  background: var(--sb-flower) no-repeat center / contain; pointer-events: none;
+}
+.skills__item::before { content: '\2713'; margin-right: .35em; color: var(--sb-ink); font-family: var(--sb-hand); }
+
+/* Experience: dotted pencil timeline */
+.experience__timeline::before {
+  background: radial-gradient(circle, var(--sb-ink) 2px, transparent 2.6px) center top / 6px 12px repeat-y;
+  width: 6px; margin-left: -2px;
+}
+
+/* Contact: envelope and note */
+.contact__links::after {
+  content: 'say hi!'; align-self: center; min-width: 110px; padding-top: 72px; text-align: center;
+  font: 600 1.4rem var(--sb-hand); color: var(--clr-sage-light);
+  background: var(--sb-envelope) no-repeat top center / 100px; pointer-events: none;
+}
+
+/* Reusable, for new items such as certifications: className="sb-stamp" */
+.sb-stamp {
+  padding: 1.25rem; background: var(--clr-white);
+  border: 8px dotted var(--clr-sand); outline: 1.5px solid var(--sb-ink); outline-offset: -14px;
+}
+
+@media (max-width: 768px) {
+  .section-title::after { width: 130px; }
+  .project-card__body::after { display: none; }
+}
