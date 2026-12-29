@@ -31,11 +31,10 @@
 }
 
 /* Handwritten notes (edit the words here). They sit in normal flow, never over content */
-.hero__cta-row::after, .about__visual::after {
+.hero__cta-row::after {
   font: 600 1.35rem/1.2 var(--sb-hand); color: var(--sb-ink); pointer-events: none;
 }
 .hero__cta-row::after { content: '\2934  come see what I\2019ve made'; flex-basis: 100%; transform: rotate(-2deg); }
-.about__visual::after { content: '\2191  little pieces of me'; display: block; max-width: 440px; width: 100%; text-align: right; transform: rotate(-2deg); }
 
 /* Projects: sketch border, washi tape, numbered label, code doodle */
 .projects__grid { counter-reset: sb-project; }
