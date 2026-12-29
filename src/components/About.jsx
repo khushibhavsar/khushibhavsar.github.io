@@ -340,6 +340,62 @@ const About = () => {
           box-shadow: 0 4px 14px rgba(45, 90, 39, 0.3);
           transform: translateY(-2px);
         }
+
+        /* Floral picture frame */
+        .about__card--image {
+          background: transparent;
+          box-shadow: none;
+          border-radius: 0;
+          max-width: 440px;
+          overflow: visible;
+        }
+        
+        .about__card-leaf-bg {
+          display: none;
+        }
+        
+        .about__card-img-wrap {
+          position: relative;
+          width: 100%;
+          aspect-ratio: 1.42 / 1;
+        
+          background-image: url('${process.env.PUBLIC_URL}/assets/green-border.webp');
+          background-size: 143% 114%;
+          background-position: center;
+          background-repeat: no-repeat;
+          background-color: transparent;
+        
+          border-radius: 0;
+          overflow: hidden;
+        }
+        
+        /* Interest photographs */
+        
+        .about__card-img-wrap > .about__card-img {
+          position: absolute;
+          top: 16%;
+          left: 11.5%;
+          width: 77%;
+          height: 68%;
+          object-fit: cover;
+          border-radius: 5px;
+        }
+        
+        /* Default profile photograph */
+        
+        .about__card-placeholder {
+          position: absolute;
+          inset: 16% 11.5%;
+          background: transparent;
+          overflow: hidden;
+        }
+        
+        .about__card-placeholder .about__card-img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          border-radius: 5px;
+        }
       `}</style>
     </section>
   );
