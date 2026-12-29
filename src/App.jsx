@@ -20,6 +20,7 @@ import Skills     from './components/Skills';
 import Experience from './components/Experience';
 import Contact    from './components/Contact';
 import Footer     from './components/Footer';
+import './styles/scrapbook.css';   // hand-drawn layer (keep last)
 
 const App = () => (
   <>
