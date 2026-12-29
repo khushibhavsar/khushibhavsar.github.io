@@ -216,10 +216,7 @@ const About = () => {
                     alt="Placeholder leaf"
                     className="about__card-img"
                   />
-                </div>
-                public/
-                └── assets/
-                    └── me.jpg
+        
               </div>
 
               {/* Caption bar */}
